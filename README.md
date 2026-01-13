@@ -91,10 +91,6 @@ wget -O data/gene_effect_19Q1.csv "https://ndownloader.figshare.com/files/142213
 2. Open and run `analysis_notebook.ipynb`
 3. Results and figures will be generated automatically
 
-## Note
-
-The most challenging part of this study for me was organizing the data, because finding the predictor X variables and the dependent Y variables depends on it. The data was very disorganized, and I had to rely on tools to make sense of it. Ideally, the genes would have been clearly identified with their corresponding proteins, because knowing that would have made the workflow toward machine learning or other methods very straightforward. The real challenge in understanding this, from my perspective, was data organization—especially since I believe the datasets have been updated and names have changed. Nevertheless, the analyses were performed correctly.
-
 ## References
 
 Chen MJ, Li J, Mills GB, Liang H. (2020). "Predicting Cancer Cell Line Dependencies From the Protein Expression Data of Reverse-Phase Protein Arrays." *JCO Clinical Cancer Informatics*, 4:357-366.
