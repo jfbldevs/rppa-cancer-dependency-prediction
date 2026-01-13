@@ -4,4 +4,3 @@ __pycache__/
 .ipynb_checkpoints/
 venv/
 *.pdf
-data/gene_effect_19Q1.csv

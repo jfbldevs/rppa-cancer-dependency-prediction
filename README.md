@@ -14,7 +14,7 @@ This project implements a simplified version of the machine learning pipeline de
 ├── analysis_notebook.ipynb    # Main analysis notebook
 ├── data/
 │   ├── CCLE_RPPA_20181003.csv # RPPA protein expression (899 cell lines × 214 proteins)
-│   ├── gene_effect_19Q1.csv   # CRISPR/Cas9 dependency scores (download required)
+│   ├── gene_effect_19Q1.csv   # CRISPR/Cas9 dependency scores (DepMap19Q1, Git LFS)
 │   └── sample_info.csv        # Cell line mapping (CCLE Name ↔ DepMap_ID)
 └── figures/
     ├── rppa_vs_dependency_scatter.png  # Scatter plots for top genes
@@ -69,25 +69,9 @@ matplotlib
 seaborn
 ```
 
-## Setup
+## Usage
 
-### Download Required Data
-
-The DepMap gene effect file (`gene_effect_19Q1.csv`) is too large for GitHub. Download it manually:
-
-1. Go to [DepMap Portal](https://depmap.org/portal/download/)
-2. Download **CRISPR (DepMap 19Q1)** gene effect data
-3. Save as `data/gene_effect_19Q1.csv`
-
-Alternatively, download directly:
-```bash
-# From DepMap (may require account)
-wget -O data/gene_effect_19Q1.csv "https://ndownloader.figshare.com/files/14221385"
-```
-
-### Run Analysis
-
-1. Ensure all data files are in the `data/` directory
+1. Clone the repository (includes Git LFS files)
 2. Open and run `analysis_notebook.ipynb`
 3. Results and figures will be generated automatically
 
